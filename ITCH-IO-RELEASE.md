@@ -63,7 +63,7 @@ The ZIP is arranged with `index.html` at its root, alongside `style.css`, the `j
 
 ## Planned optional DLC
 
-A separate pack of five exclusive bonus levels is planned for **US$5**, as one purchase. The in-game DLC panel is currently a coming-soon preview. Do not list the pack as available or accept payment until the levels, checkout, purchase verification, and delivery have been tested.
+A separate pack of five exclusive bonus levels is almost complete and planned for release on itch.io. The price has not been announced. The in-game DLC panel is currently a coming-soon preview. Do not list the pack as available or accept payment until the levels, checkout, purchase verification, and delivery have been tested.
 
 ## Credits and licensing
 

@@ -55,7 +55,7 @@ Keep obstacle timing fair and preserve the **Steady camera** option. The pack sh
 
 One possible business model is to keep the current game available as a free base edition and offer optional, separately developed level packs or expansions.
 
-A tentative example price discussed is **US$5 for the five-level pack**. This is an idea to evaluate—not a decided price or a promise to customers. A storefront such as itch.io could be considered for distribution.
+The five-level pack is almost complete and is planned for release on **itch.io**. The price has not been announced.
 
 Before selling an expansion, decide together:
 

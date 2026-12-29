@@ -61,7 +61,9 @@ Online rooms use [PeerJS](https://peerjs.com) and its public PeerJS server to in
 
 ## Storefront edition
 
-The free Community Edition is being prepared for an itch.io browser release. A separate five-level DLC pack is planned at a one-time price of **US$5**. The in-game DLC panel is a preview only; purchases and paid-level unlocking are not live yet.
+The free Community Edition is being prepared for an itch.io browser release.
+
+**DLC:** a separate five-level pack is being built and is almost complete. It is planned for release on **itch.io**. The in-game DLC panel is a preview only, and the pack can't be bought yet.
 
 See [ITCH-IO-RELEASE.md](ITCH-IO-RELEASE.md) for the draft store description, browser requirements, packaging checklist, and release checks.
 
@@ -153,7 +155,7 @@ Same Speed began as a collaboration between Wonka15 and LexZeon. The project con
 - **Wonka15** — cofounder, codeveloper, project owner, original game concept, and creative direction.
 - **LexZeon** — cofounder and codeveloper; original project contributions, AI workflow, and hosting work.
 - **Claude by Anthropic** — AI-assisted implementation of the original project.
-- **Daniel Davis** — inspiration for the idea of making motion feel faster without changing its actual speed; not a project contributor.
+- **Daniel Davis** — the reason this game came to fruition. On LinkedIn he shared a moving-box demo for game designers, showing how different camera styles can make the same speed feel faster. He did not create this game, but the camera styles he showcased there are what inspired it.
 - **Rika** — helped shape early mode-planning discussions.
 
 Please retain upstream attribution when redistributing or adapting this project.
